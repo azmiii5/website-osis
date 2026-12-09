@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1f3a">
+  <title>Admin Dashboard — OSIS SMKN 1 Katibung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <header class="admin-topbar">
+    <div class="admin-container topbar-inner">
+      <a class="topbar-brand" href="index.html">
+        <img src="images/logo-osis.jpg" alt="Logo OSIS" class="topbar-logo">
+        <div>
+          <strong>ADMIN OSIS SMKN 1 KATIBUNG</strong>
+          <small>Database Gratis Supabase • Periode 2026/2027</small>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <a href="index.html" class="btn btn-outline">← Lihat Website</a>
+        <span id="adminUserBadge" class="user-badge" hidden></span>
+        <button type="button" id="logoutBtn" class="btn btn-gold" hidden>Keluar</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-container admin-main">
+
+    <!-- Peringatan Konfigurasi -->
+    <section id="configWarning" class="notice-card" hidden>
+      <h2>Supabase Belum Dikonfigurasi</h2>
+      <p>
+        Database gratis menggunakan <strong>Supabase Free Tier</strong>. Untuk mengaktifkan login dan CRUD:
+      </p>
+      <ol>
+        <li>Buat project gratis di <a href="https://supabase.com/" target="_blank" rel="noopener">supabase.com</a>.</li>
+        <li>Buka <strong>SQL Editor</strong> lalu jalankan seluruh isi file <code>supabase-schema.sql</code>.</li>
+        <li>Salin <strong>Project URL</strong> dan <strong>anon key</strong> ke file <code>supabase-config.js</code>.</li>
+        <li>Buat akun admin di <strong>Authentication &gt; Users</strong> dan tambahkan role <code>'admin'</code> di tabel <code>profiles</code> (lihat <code>README.md</code>).</li>
+      </ol>
+    </section>
+
+    <!-- Halaman Login -->
+    <section id="loginSection" class="auth-wrap">
+      <div class="auth-card">
+        <span class="auth-kicker">PORTAL PENGELOLA KONTEN</span>
+        <h1>Masuk Dashboard Admin</h1>
+        <p class="auth-desc">Gunakan akun email &amp; password pengurus yang terdaftar sebagai <code>admin</code> atau <code>editor</code> di Supabase.</p>
+
+        <form id="loginForm" class="admin-form">
+          <label>
+            Email Pengurus
+            <input type="email" id="loginEmail" required placeholder="admin@osis-smkn1katibung.sch.id" autocomplete="username">
+          </label>
+          <label>
+            Password
+            <input type="password" id="loginPassword" required placeholder="Masukkan password" autocomplete="current-password">
+          </label>
+          <button type="submit" id="loginBtn" class="btn btn-navy btn-block">Masuk ke Dashboard</button>
+          <p id="loginStatus" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Dashboard CRUD -->
+    <section id="dashboardSection" hidden>
+
+      <div class="stats-grid" id="statsGrid">
+        <div class="stat-card"><span>Pengurus</span><strong id="statMembers">0</strong></div>
+        <div class="stat-card"><span>Program Kerja</span><strong id="statPrograms">0</strong></div>
+        <div class="stat-card"><span>Galeri</span><strong id="statGallery">0</strong></div>
+        <div class="stat-card"><span>Aspirasi Masuk</span><strong id="statAspirations">0</strong></div>
+      </div>
+
+      <nav class="tab-bar" role="tablist" aria-label="Kategori data database">
+        <button type="button" class="tab-btn active" data-tab="members">Pengurus</button>
+        <button type="button" class="tab-btn" data-tab="programs">Program Kerja</button>
+        <button type="button" class="tab-btn" data-tab="gallery">Galeri</button>
+        <button type="button" class="tab-btn" data-tab="aspirations">Aspirasi SPEAK</button>
+      </nav>
+
+      <div id="globalToast" class="toast" hidden role="status"></div>
+
+      <!-- TAB: MEMBERS -->
+      <div class="tab-panel" data-panel="members">
+        <div class="panel-grid">
+          <div class="card">
+            <h2 id="memberFormTitle">Tambah Pengurus</h2>
+            <form id="memberForm" class="admin-form">
+              <input type="hidden" id="memberId">
+              <label>Nama Lengkap <input type="text" id="memberName" required placeholder="Contoh: Safa Al Zena"></label>
+              <div class="form-row-2">
+                <label>Jabatan <input type="text" id="memberRole" required placeholder="Ketua / Anggota"></label>
+                <label>Kelas <input type="text" id="memberClass" required placeholder="XI RPL"></label>
+              </div>
+              <div class="form-row-2">
+                <label>
+                  Seksi Bidang
+                  <select id="memberSection" required>
+                    <option value="Pengurus Inti">Pengurus Inti</option>
+                    <option value="Seksi Bidang Humas">Seksi Bidang Humas</option>
+                    <option value="Seksi Bidang Kerohanian">Seksi Bidang Kerohanian</option>
+                    <option value="Seksi Bidang Kedisiplinan">Seksi Bidang Kedisiplinan</option>
+                    <option value="Seksi Bidang Keamanan">Seksi Bidang Keamanan</option>
+                    <option value="Seksi Bidang Kreativitas, Keterampilan dan Kewirausahaan">Seksi Bidang Kreativitas, Keterampilan dan Kewirausahaan</option>
+                    <option value="Seksi Bidang Kualitas Jasmani, Kesehatan dan Gizi">Seksi Bidang Kualitas Jasmani, Kesehatan dan Gizi</option>
+                    <option value="Seksi Bidang Teknologi, Informasi dan Komunikasi (TIK)">Seksi Bidang Teknologi, Informasi dan Komunikasi (TIK)</option>
+                  </select>
+                </label>
+                <label>Urutan Tampil <input type="number" id="memberOrder" value="1" min="0"></label>
+              </div>
+              <label>URL Foto (atau upload file di bawah) <input type="text" id="memberPhotoUrl" placeholder="images/anggota/... atau https://..."></label>
+              <label>Upload Foto ke Storage (opsional) <input type="file" id="memberPhotoFile" accept="image/*"></label>
+              <label class="checkbox-row"><input type="checkbox" id="memberPublished" checked> Tampilkan di website publik</label>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-navy">Simpan Pengurus</button>
+                <button type="button" id="memberCancel" class="btn btn-outline-dark" hidden>Batal Edit</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <div class="list-header">
+              <h2>Daftar Pengurus</h2>
+              <select id="memberFilterSection">
+                <option value="ALL">Semua Seksi</option>
+              </select>
+            </div>
+            <div id="membersList" class="data-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: PROGRAMS -->
+      <div class="tab-panel" data-panel="programs" hidden>
+        <div class="panel-grid">
+          <div class="card">
+            <h2 id="programFormTitle">Tambah Program Kerja</h2>
+            <form id="programForm" class="admin-form">
+              <input type="hidden" id="programId">
+              <div class="form-row-2">
+                <label>Kode <input type="text" id="programCode" placeholder="PROGRAM 04"></label>
+                <label>Ikon <input type="text" id="programIcon" value="◎" maxlength="4"></label>
+              </div>
+              <label>Nama Program <input type="text" id="programTitle" required placeholder="Contoh: SPEAK"></label>
+              <label>Subjudul / Slogan <input type="text" id="programSubtitle" placeholder="School Place for Expression..."></label>
+              <div class="form-row-2">
+                <label>
+                  Kategori
+                  <select id="programCategory">
+                    <option value="aspirasi">Aspirasi</option>
+                    <option value="kreativitas">Kreativitas</option>
+                    <option value="kewirausahaan">Kewirausahaan</option>
+                    <option value="kedisiplinan">Kedisiplinan</option>
+                    <option value="kerohanian">Kerohanian</option>
+                    <option value="sosial">Sosial</option>
+                  </select>
+                </label>
+                <label>Urutan <input type="number" id="programOrder" value="1" min="0"></label>
+              </div>
+              <label>Deskripsi <textarea id="programDesc" rows="4" required placeholder="Jelaskan tujuan dan pelaksanaan program kerja..."></textarea></label>
+              <label class="checkbox-row"><input type="checkbox" id="programPublished" checked> Tampilkan di website publik</label>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-navy">Simpan Program</button>
+                <button type="button" id="programCancel" class="btn btn-outline-dark" hidden>Batal Edit</button>
+              </div>
+            </form>
+          </div>
+          <div class="card">
+            <h2>Daftar Program Kerja</h2>
+            <div id="programsList" class="data-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: GALLERY -->
+      <div class="tab-panel" data-panel="gallery" hidden>
+        <div class="panel-grid">
+          <div class="card">
+            <h2 id="galleryFormTitle">Tambah Foto Galeri</h2>
+            <form id="galleryForm" class="admin-form">
+              <input type="hidden" id="galleryId">
+              <label>Judul Kegiatan <input type="text" id="galleryTitle" required placeholder="Contoh: Upacara Sumpah Pemuda"></label>
+              <div class="form-row-2">
+                <label>Kategori <input type="text" id="galleryCategory" value="KEGIATAN" placeholder="KEGIATAN / LOMBA"></label>
+                <label>Urutan <input type="number" id="galleryOrder" value="1" min="0"></label>
+              </div>
+              <label>Keterangan Foto (Lightbox) <input type="text" id="galleryCaption" placeholder="Keterangan singkat dokumentasi..."></label>
+              <label>URL Gambar (atau upload file di bawah) <input type="text" id="galleryImageUrl" placeholder="https://..."></label>
+              <label>Upload Gambar ke Storage <input type="file" id="galleryImageFile" accept="image/*"></label>
+              <label class="checkbox-row"><input type="checkbox" id="galleryFeatured"> Jadikan foto utama (ukuran besar)</label>
+              <label class="checkbox-row"><input type="checkbox" id="galleryPublished" checked> Tampilkan di website publik</label>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-navy">Simpan Galeri</button>
+                <button type="button" id="galleryCancel" class="btn btn-outline-dark" hidden>Batal Edit</button>
+              </div>
+            </form>
+          </div>
+          <div class="card">
+            <h2>Daftar Galeri Kegiatan</h2>
+            <div id="galleryList" class="data-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: ASPIRATIONS -->
+      <div class="tab-panel" data-panel="aspirations" hidden>
+        <div class="card">
+          <div class="list-header">
+            <h2>Kotak Aspirasi Siswa (SPEAK)</h2>
+            <button type="button" id="refreshAspirations" class="btn btn-outline-dark">Muat Ulang</button>
+          </div>
+          <p class="muted-note">Aspirasi dikirim langsung oleh siswa melalui formulir SPEAK di halaman utama.</p>
+          <div id="aspirationsList" class="data-list"></div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

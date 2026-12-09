@@ -1,0 +1,1490 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta name="description" content="Website resmi OSIS SMKN 1 Katibung periode 2026/2027. Informasi organisasi, program kerja, kegiatan, berita, dan agenda.">
+  <meta property="og:title" content="OSIS SMKN 1 Katibung">
+  <meta property="og:description" content="Satu organisasi, banyak inspirasi. Website resmi OSIS SMKN 1 Katibung periode 2026/2027.">
+  <meta property="og:type" content="website">
+
+  <title>OSIS SMKN 1 Katibung — 2026/2027</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  
+<style>
+  .org-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    margin-top: 45px;
+  }
+
+  .org-card {
+    background: #fff;
+    border: 1px solid #e9e5dc;
+    border-radius: 14px;
+    padding: 23px 18px;
+    text-align: center;
+    width: 100%;
+    box-shadow: 0 8px 25px rgba(11,31,58,.045);
+  }
+
+  .org-card h3 {
+    color: #0b1f3a;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 10px 0 5px;
+  }
+
+  .org-card p {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  .org-role {
+    color: #b18b45;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  .org-avatar {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: #e9edf2;
+    color: #0b1f3a;
+    font-size: 19px;
+    font-weight: 800;
+  }
+
+  .org-card.main {
+    background: #0b1f3a;
+    border-color: #0b1f3a;
+  }
+
+  .org-card.main h3,
+  .org-card.main p {
+    color: white;
+  }
+
+  .org-card.main .org-avatar {
+    background: #d6b36a;
+    color: #0b1f3a;
+  }
+
+  .org-card.main .org-role {
+    color: #e6c77e;
+  }
+
+  .org-leadership,
+  .org-secretariat {
+    display: grid;
+    width: 100%;
+    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .org-divisions {
+    display: grid;
+    width: 100%;
+    gap: 18px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .org-heading {
+    width: 100%;
+    text-align: center;
+    margin: 22px 0 0;
+  }
+
+  .org-heading span {
+    color: #b18b45;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+
+  .org-heading h3 {
+    color: #0b1f3a;
+    font-size: 23px;
+    margin-top: 8px;
+  }
+
+  .org-division {
+    border-top: 3px solid #d6b36a;
+  }
+
+  .org-division .org-avatar {
+    width: 43px;
+    height: 43px;
+    font-size: 14px;
+  }
+
+  .org-division h3 {
+    font-size: 14px;
+  }
+
+  .org-connector {
+    width: 1px;
+    height: 25px;
+    background: #d6b36a;
+  }
+
+  .org-note {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 30px;
+  }
+
+  .hero-placeholder {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #183653, #0b1f3a);
+    color: #d6b36a;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 800;
+  }
+
+  .team-placeholder {
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #e9e4d8, #c9c1ae);
+    color: #0b1f3a;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-align: center;
+    padding: 20px;
+  }
+.brand {
+    gap: 12px;
+  }
+
+  /* Logo sekolah dan OSIS */
+  .brand-logos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .brand-logo-img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    padding: 3px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #d6b36a;
+    display: block;
+  }
+
+  .footer-brand .brand-logo-img {
+    width: 44px;
+    height: 44px;
+  }
+
+  @media (max-width: 480px) {
+    .brand-logos { gap: 5px; }
+    .brand-logo-img {
+      width: 38px;
+      height: 38px;
+    }
+  }
+
+  /* TABLET */
+  @media(max-width: 850px) {
+    .org-members-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media(max-width: 760px) {
+    .org-divisions {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  /* HP */
+  @media(max-width: 480px) {
+    .org-leadership,
+    .org-secretariat {
+      grid-template-columns: 1fr;
+    }
+
+    .org-divisions {
+      grid-template-columns: 1fr;
+    }
+
+    .org-card {
+      padding: 20px 14px;
+    }
+}
+  .hero-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* PEMBINA OSIS */
+.advisor-card {
+  max-width: 850px;
+  margin: 35px auto;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  background: #fff;
+  border: 1px solid rgba(201,166,74,.35);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,.08);
+  transition: .3s ease;
+}
+
+.advisor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(0,0,0,.13);
+}
+
+.advisor-photo {
+  position: relative;
+  min-height: 350px;
+  background: #101f3c;
+}
+
+.advisor-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+.advisor-label {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  background: #c9a64a;
+  color: #101f3c;
+  padding: 9px 15px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.advisor-info {
+  padding: 38px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.advisor-kicker {
+  color: #b18b32;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.advisor-info h3 {
+  color: #101f3c;
+  font-size: 29px;
+  margin: 12px 0 5px;
+}
+
+.advisor-position {
+  color: #b18b32;
+  font-weight: 700;
+  margin: 0;
+}
+
+.advisor-line {
+  width: 55px;
+  height: 3px;
+  background: #c9a64a;
+  margin: 20px 0;
+}
+
+.advisor-description {
+  color: #596273;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.advisor-quote {
+  margin-top: 12px;
+  padding: 15px;
+  background: #f7f5ef;
+  border-left: 3px solid #c9a64a;
+  color: #34415a;
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+@media (max-width: 650px) {
+  .advisor-card {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+  }
+
+  .advisor-photo {
+    min-height: 300px;
+    max-height: 350px;
+  }
+
+  .advisor-photo img {
+    height: 330px;
+    min-height: 0;
+  }
+
+  .advisor-info {
+    padding: 27px 23px;
+  }
+}
+
+/* MENCEGAH TEKS BERTUMPUK DENGAN FOTO DI HP */
+
+</style>
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT -->
+  <div class="announcement">
+    <div class="container announcement-inner">
+      <span class="announcement-dot"></span>
+      <span>Website resmi OSIS SMKN 1 Katibung</span>
+      <span class="announcement-period">Periode 2026/2027</span>
+    </div>
+  </div>
+
+  <!-- NAVIGASI -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="#beranda" aria-label="OSIS SMKN 1 Katibung, beranda">
+        <div class="brand-logos">
+          <img class="brand-logo-img" src="images/logo-sekolah.jpg" alt="Logo SMKN 1 Katibung">
+          <img class="brand-logo-img" src="images/logo-osis.jpg" alt="Logo OSIS">
+        </div>
+        <div class="brand-copy">
+          <strong>OSIS SMKN 1 KATIBUNG</strong>
+          <small>Organisasi Siswa Intra Sekolah</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#beranda">Beranda</a>
+        <a class="nav-link" href="#profil">Profil</a>
+        <a class="nav-link" href="#struktur">Pengurus</a>
+        <a class="nav-link" href="#program">Program Kerja</a>
+        <a class="nav-link" href="#kegiatan">Kegiatan</a>
+        <a class="nav-link nav-cta" href="#aspirasi">Aspirasi <span>↗</span></a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- BERANDA -->
+    <section class="hero section-dark" id="beranda">
+      <div class="hero-grid"></div>
+
+      <div class="container hero-layout">
+
+        <div class="hero-content reveal">
+
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            ORGANISASI SISWA · 2026/2027
+          </div>
+
+          <h1>Bersama Bergerak,<br><em>Mengukir</em> Perubahan.</h1>
+
+          <p class="hero-description">
+            Ruang bagi siswa untuk bertumbuh, berkolaborasi, dan menghadirkan dampak positif bagi lingkungan sekolah.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-gold" href="#profil">Kenali Organisasi <span>↗</span></a>
+            <a class="button button-outline" href="#program">Jelajahi Program</a>
+          </div>
+
+          <div class="hero-note">
+            <div class="note-line"></div>
+            <span>Satu organisasi, banyak inspirasi.</span>
+          </div>
+
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+
+          <div class="hero-image-frame">
+
+            <img
+          src="images/beranda.jpg"
+            alt="Dokumentasi kegiatan OSIS SMKN 1 Katibung"
+               class="hero-photo"
+>
+
+            <div class="image-shade"></div>
+
+            <div class="image-caption">
+              <span class="caption-kicker">OSIS SMKN 1 KATIBUNG</span>
+              <strong>Berani berkontribusi.<br>Siap menginspirasi.</strong>
+            </div>
+
+          </div>
+
+          <div class="hero-stamp">
+            <span>EST.</span>
+            <strong>2026</strong>
+            <small>PERIODE<br>2026—2027</small>
+          </div>
+
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-bottom container">
+        <span>LAMPUNG SELATAN · INDONESIA</span>
+        <a href="#profil" class="scroll-cue">GULIR UNTUK MENJELAJAH <span>↓</span></a>
+      </div>
+    </section>
+
+    <!-- PROFIL -->
+    <section class="intro-section section-pad" id="profil">
+      <div class="container intro-grid">
+
+        <div class="section-label reveal">
+          <span>01 / TENTANG KAMI</span>
+          <i></i>
+        </div>
+
+        <div class="intro-copy reveal">
+          <p class="overline">MENGENAL OSIS KAMI</p>
+
+          <h2>Bukan sekadar organisasi.<br><em>Tempat ide menjadi aksi.</em></h2>
+
+          <p class="lead">
+            OSIS SMKN 1 Katibung menjadi wadah bagi siswa untuk belajar memimpin, bekerja sama, menyampaikan aspirasi, dan menciptakan kegiatan sekolah yang positif.
+          </p>
+
+          <p class="body-copy">
+            Melalui semangat kebersamaan dan tanggung jawab, kami berupaya membangun lingkungan sekolah yang aktif, kreatif, dan saling mendukung. Setiap gagasan memiliki ruang untuk tumbuh dan setiap siswa punya kesempatan untuk berkontribusi.
+          </p>
+
+          <a class="text-link" href="#struktur">Lihat struktur organisasi <span>↗</span></a>
+        </div>
+
+        <div class="intro-aside reveal">
+          <div class="quote-mark">“</div>
+          <blockquote>Perubahan besar dimulai dari langkah kecil yang dilakukan bersama.</blockquote>
+          <div class="quote-rule"></div>
+          <span>SEMANGAT KEPENGURUSAN 2026/2027</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NILAI ORGANISASI -->
+    <section class="values-section section-pad">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <p class="overline">NILAI YANG KAMI BAWA</p>
+            <h2>Bergerak dengan <em>tujuan.</em></h2>
+          </div>
+          <p>Menjadikan organisasi sebagai ruang belajar dan bertumbuh bersama.</p>
+        </div>
+
+        <div class="values-grid">
+
+          <article class="value-card reveal">
+            <span class="value-number">01</span>
+            <div class="value-icon">✳</div>
+            <h3>Kolaborasi</h3>
+            <p>Menghargai perbedaan dan menyatukan ide untuk tujuan bersama.</p>
+          </article>
+
+          <article class="value-card reveal reveal-delay-1">
+            <span class="value-number">02</span>
+            <div class="value-icon">◇</div>
+            <h3>Integritas</h3>
+            <p>Menjalankan amanah dengan jujur, disiplin, dan bertanggung jawab.</p>
+          </article>
+
+          <article class="value-card reveal reveal-delay-2">
+            <span class="value-number">03</span>
+            <div class="value-icon">↗</div>
+            <h3>Kreativitas</h3>
+            <p>Mengembangkan gagasan baru yang bermanfaat bagi warga sekolah.</p>
+          </article>
+
+          <article class="value-card reveal reveal-delay-3">
+            <span class="value-number">04</span>
+            <div class="value-icon">◎</div>
+            <h3>Kepedulian</h3>
+            <p>Membangun lingkungan sekolah yang aman, nyaman, dan inklusif.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- VISI MISI -->
+    <section class="vision-section section-pad section-dark">
+      <div class="container vision-grid">
+
+        <div class="vision-title reveal">
+          <p class="overline gold-text">ARAH DAN KOMITMEN</p>
+          <h2>Visi &<br><em>Misi.</em></h2>
+          <span class="vision-index">2026 — 2027</span>
+        </div>
+
+        <div class="vision-content reveal">
+
+          <div class="vision-block">
+            <span class="mini-label">VISI</span>
+            <p>“Mewujudkan OSIS SMK Negeri 1 Katibung yang demokratis, visioner, inklusif, dan solid sebagai penggerak aspirasi serta pengembangan potensi siswa untuk membentuk generasi cerdas, kritis, kreatif, berintegritas, dan berakhlak mulia berlandaskan nilai-nilai Pancasila”</p>
+          </div>
+
+          <div class="vision-block mission-block">
+            <span class="mini-label">MISI</span>
+            <ol>
+              <li>Memperkuat solidaritas dengan menyatukan perbedaan dan membangun kebersamaan seluruh siswa.</li>
+              <li>Mewujudkan OSIS yang responsif dengan menampung aspirasi dan menghadirkan solusi nyata bagi kemajuan sekolah.</li>
+              <li>Mengembangkan potensi siswa melalui kreativitas, inovasi, dan budaya berpikir kritis.</li>
+              <li>Membentuk generasi berintegritas yang disiplin, bertanggung jawab, berakhlak mulia, dan berpegang pada nilai-nilai Pancasila.</li>
+            </ol>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    
+<!-- PEMBINA OSIS -->
+<section class="section" id="pembina">
+  <div class="section-heading">
+    <span class="eyebrow">STRUKTUR ORGANISASI</span>
+    <h2>Pembina OSIS</h2>
+    <p>Sosok pembimbing dan pendamping organisasi siswa</p>
+  </div>
+
+  <div class="advisor-card">
+    <div class="advisor-photo">
+      <img src="images/pembina.jpg" alt="Foto Pembina OSIS">
+      <span class="advisor-label">PEMBINA OSIS</span>
+    </div>
+
+    <div class="advisor-info">
+      <span class="advisor-kicker">SMK NEGERI 1 KATIBUNG</span>
+      <h3>NANDANA AZMI RAFI, S.T, M.T</h3>
+      <p class="advisor-position">Pembina OSIS</p>
+      <div class="advisor-line"></div>
+      <p class="advisor-description">
+        Membimbing, mengarahkan, dan mendukung seluruh kegiatan
+        OSIS dalam mewujudkan organisasi siswa yang aktif,
+        kreatif, disiplin, dan bertanggung jawab.
+      </p>
+      <div class="advisor-quote">
+        "Membentuk generasi yang berkarakter, kreatif, dan berprestasi."
+      </div>
+    </div>
+  </div>
+</section>
+  
+</section>
+
+    <!-- STRUKTUR ORGANISASI -->
+
+<section class="team-section section-pad" id="struktur">
+
+  <style>
+    .org-directory {
+      margin-top: 38px;
+    }
+
+    .org-summary {
+      text-align: center;
+      margin-bottom: 35px;
+      color: #777;
+      font-size: 13px;
+    }
+
+    .org-summary strong {
+      color: #b18b45;
+      font-size: 22px;
+    }
+
+    .org-group {
+      margin-bottom: 42px;
+    }
+
+    .org-group-heading {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+      padding-bottom: 13px;
+      border-bottom: 1px solid #e9e5dc;
+    }
+
+    .org-group-number {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      color: #0b1f3a;
+      background: #d6b36a;
+      font-weight: 800;
+      font-size: 13px;
+    }
+
+    .org-group-heading h3 {
+      color: #0b1f3a;
+      font-size: 18px;
+      margin: 0;
+    }
+
+    .org-group-heading p {
+      color: #888;
+      font-size: 12px;
+      margin: 4px 0 0;
+    }
+
+    .org-members-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    .org-member-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 0;
+      padding: 17px 14px;
+      border: 1px solid #e9e5dc;
+      border-radius: 13px;
+      background: #fff;
+      box-shadow: 0 5px 18px rgba(11,31,58,.035);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .org-member-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 25px rgba(11,31,58,.09);
+    }
+
+    .org-member-avatar {
+      width: 43px;
+      height: 43px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #0b1f3a;
+      color: #e6c77e;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .org-member-info {
+      min-width: 0;
+    }
+
+    .org-member-role {
+      display: inline-block;
+      margin-bottom: 5px;
+      color: #b18b45;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .9px;
+      text-transform: uppercase;
+    }
+
+    .org-member-info h4 {
+      color: #0b1f3a;
+      font-size: 13px;
+      line-height: 1.5;
+      margin: 0 0 4px;
+      overflow-wrap: anywhere;
+    }
+
+    .org-member-info p {
+      color: #858585;
+      font-size: 11px;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    .org-member-card.org-leader {
+      border-color: #d6b36a;
+      background: #fffdf8;
+    }
+
+    .org-member-card.org-leader .org-member-avatar {
+      background: #d6b36a;
+      color: #0b1f3a;
+    }
+
+    .org-final-note {
+    color: #888;  
+    font-size: 12px;
+    line-height: 1.8;
+    text-align: center;
+    margin-top: 25px;
+    display: none !important;
+}
+
+    @media(max-width: 850px) {
+      .org-members-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media(max-width: 520px) {
+      .org-members-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .org-member-card {
+        padding: 14px;
+      }
+
+      .org-group-heading h3 {
+        font-size: 16px;
+      }
+    }
+
+    /* Direktori foto anggota: gaya carousel profil */
+    .org-filter {
+      display:flex; gap:9px; overflow-x:auto; padding:4px 2px 14px;
+      scrollbar-width:thin; margin-bottom:22px;
+    }
+    .org-filter-btn {
+      flex:0 0 auto; border:1px solid #e9e5dc; border-radius:30px;
+      padding:9px 15px; background:#fff; color:#0b1f3a;
+      font:600 11px "DM Sans",sans-serif; cursor:pointer;
+    }
+    .org-filter-btn.active { background:#0b1f3a; color:#e6c77e; border-color:#0b1f3a; }
+    .org-showcase {
+      position:relative; overflow:hidden; border-radius:20px;
+      background:linear-gradient(120deg,#f7f5ef 0%,#fff 62%,#e9edf2 100%);
+      border:1px solid #e9e5dc; padding:clamp(22px,5vw,52px);
+      min-height:390px;
+    }
+    .org-showcase-copy { position:relative; min-height:310px; display:flex; flex-direction:column; justify-content:center; }
+    .org-showcase-kicker { color:#b18b45; font-size:10px; font-weight:800; letter-spacing:2px; }
+    .org-showcase-count {
+      position:absolute; right:0; top:0; color:#0b1f3a;
+      font-size:clamp(22px,4vw,38px); font-weight:800;
+    }
+    .org-showcase-photo-wrap {
+      position:absolute; right:4%; bottom:0; width:min(32%,270px);
+      height:95%; display:flex; align-items:flex-end; justify-content:center;
+    }
+    .org-showcase-photo {
+      position:relative; width:100%; height:100%; display:flex;
+      align-items:center; justify-content:center; overflow:hidden;
+      border-radius:48% 48% 12px 12px; background:#e2e6eb;
+      border-bottom:5px solid #d6b36a;
+    }
+    .org-showcase-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center top; }
+    .org-photo-fallback {
+      color:#0b1f3a; font-size:clamp(44px,8vw,78px); font-weight:800;
+    }
+    .org-showcase-text {
+      position:relative; z-index:1; width:58%; max-width:58%;
+      min-width:0; padding-top:38px; padding-right:12px;
+    }
+    .org-showcase-text p { color:#b18b45; font-size:10px; font-weight:800; letter-spacing:1.6px; margin:0 0 12px; }
+    .org-showcase-text h3 {
+      color:#0b1f3a; font-size:clamp(28px,4vw,54px); line-height:1.08;
+      letter-spacing:-1.5px; overflow-wrap:anywhere; word-break:normal;
+      margin:0 0 20px;
+    }
+    .org-showcase-meta { display:flex; flex-wrap:wrap; gap:9px; }
+    .org-showcase-meta span {
+      background:#0b1f3a; color:#fff; border-radius:30px;
+      padding:8px 12px; font-size:10px; font-weight:700;
+    }
+    .org-showcase-meta span:first-child { background:#d6b36a; color:#0b1f3a; }
+    .org-showcase-controls { display:flex; align-items:center; gap:13px; margin-top:22px; }
+    .org-showcase-controls button {
+      width:38px; height:38px; border:0; border-radius:50%;
+      background:#0b1f3a; color:#e6c77e; font-size:19px; cursor:pointer;
+    }
+    .org-showcase-progress { flex:1; height:3px; background:#d9dce0; overflow:hidden; }
+    .org-showcase-progress span { display:block; width:0; height:100%; background:#d6b36a; transition:width .25s ease; }
+    .org-thumb-heading { display:flex; justify-content:space-between; gap:12px; margin:26px 0 12px; color:#0b1f3a; font-size:10px; font-weight:800; letter-spacing:1.4px; }
+    .org-thumb-heading span:last-child { color:#b18b45; letter-spacing:0; }
+    .org-thumb-track { display:flex; gap:12px; overflow-x:auto; padding:4px 2px 14px; scroll-snap-type:x mandatory; }
+    .org-thumb {
+      flex:0 0 116px; scroll-snap-align:start; border:1px solid #e9e5dc;
+      border-radius:12px; background:#fff; padding:9px; text-align:left; cursor:pointer;
+    }
+    .org-thumb.active { border:2px solid #d6b36a; background:#fffdf8; }
+    .org-thumb-photo { position:relative; display:grid; place-items:center; height:96px; overflow:hidden; border-radius:8px; background:#e9edf2; color:#0b1f3a; font-size:23px; font-weight:800; }
+    .org-thumb-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    .org-thumb-name { display:block; color:#0b1f3a; font-size:11px; font-weight:800; line-height:1.4; margin-top:8px; }
+    .org-thumb-role { display:block; color:#b18b45; font-size:9px; margin-top:4px; }
+    @media(max-width:600px) {
+      .org-showcase { min-height:340px; padding:20px 17px; }
+      .org-showcase-copy { min-height:275px; }
+      .org-showcase-photo-wrap { right:0; width:43%; height:78%; }
+      .org-showcase-text { width:75%; padding-top:45px; }
+      .org-showcase-text h3 { font-size:clamp(25px,8vw,40px); letter-spacing:-1px; }
+      .org-showcase-count { font-size:22px; }
+      .org-showcase-meta { max-width:65%; }
+    }
+    /* ANIMASI PERGANTIAN SLIDE ANGGOTA */
+.org-showcase-copy.is-changing .org-showcase-text {
+  animation: orgTextSlide .65s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.org-showcase-copy.is-changing .org-showcase-photo-wrap {
+  animation: orgPhotoSlide .75s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+@keyframes orgTextSlide {
+  from {
+    opacity: 0;
+    transform: translateX(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes orgPhotoSlide {
+  from {
+    opacity: 0;
+    transform: translateX(45px) scale(.92);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .org-showcase-copy.is-changing .org-showcase-text,
+  .org-showcase-copy.is-changing .org-showcase-photo-wrap {
+    animation: none;
+  }
+}
+
+/* TATA LETAK STRUKTUR ORGANISASI: FOTO DI ATAS, INFORMASI DI BAWAH */
+@media (max-width: 900px) {
+  .org-showcase {
+    min-height: 0;
+    padding: 22px 18px;
+  }
+
+  .org-showcase-copy {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 16px;
+    min-height: 0;
+  }
+
+  .org-showcase-count {
+    position: relative;
+    order: 0;
+    align-self: flex-end;
+    margin-bottom: -4px;
+  }
+
+  .org-showcase-photo-wrap {
+    position: relative !important;
+    inset: auto !important;
+    order: 1;
+    width: min(82%, 310px) !important;
+    height: 360px !important;
+    margin: 0 auto;
+    flex-shrink: 0;
+  }
+
+  .org-showcase-kicker {
+    order: 2;
+    display: block;
+    margin-top: 4px;
+  }
+
+  .org-showcase-text {
+    position: relative !important;
+    order: 3;
+    z-index: 1;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    padding-top: 0 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .org-showcase-text h3 {
+    font-size: clamp(27px, 7vw, 42px);
+    line-height: 1.08;
+    letter-spacing: -1px;
+    overflow-wrap: anywhere;
+  }
+
+  .org-showcase-meta {
+    max-width: 100% !important;
+  }
+}
+
+  </style>
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div>
+        <p class="overline">02 / STRUKTUR ORGANISASI</p>
+        <h2>Kenali <em>pengurus.</em></h2>
+      </div>
+      <p>Satu organisasi, banyak peran, dan satu tujuan untuk memajukan sekolah.</p>
+    </div>
+
+    <div class="org-directory">
+
+      <div class="org-summary">
+        <strong id="orgTotal">74</strong><br>
+        Pengurus OSIS Periode 2026/2027
+      </div>
+
+      <div id="orgDirectory"></div>
+
+    </div>
+
+    <p class="org-final-note">
+      Data pengurus OSIS SMKN 1 Katibung periode 2026/2027.
+      Nama, jabatan, dan kelas disusun berdasarkan daftar yang diberikan.
+    </p>
+
+  </div>
+
+  <script>
+    const orgSections = [
+      {
+        title: "Pengurus Inti",
+        members: [
+          ["Safa Al Zena", "Ketua", "XI RPL"],
+          ["Juwita Dwi Salsa", "Wakil Ketua I", "XI RPL"],
+          ["Dian Afrizal", "Wakil Ketua II", "X DKV 2"],
+          ["Septa Ervina", "Sekretaris I", "XI RPL"],
+          ["Jahrah Ainun Farra", "Sekretaris II", "X RPL 1"],
+          ["Rena Hardi Astuti", "Bendahara I", "XI ATPH 2"],
+          ["Maghfiroh Salsabila", "Bendahara II", "X RPL 1"]
+        ]
+      },
+
+      {
+        title: "Seksi Bidang Humas",
+        members: [
+          ["Monica Zulva Kurniawati", "Ketua Seksi", "XI ATPH 1"],
+          ["Eron Maulana Sanjaya", "Anggota", "X RPL 1"],
+          ["Sela Santika", "Anggota", "X DKV 1"],
+          ["Natasya Aulia", "Anggota", "X DKV 1"],
+          ["Gea Ananda", "Anggota", "X RPL 2"],
+          ["Regina Zelda", "Anggota", "X ATPH 2"],
+          ["Toni", "Anggota", "X DKV 2"]
+        ]
+      },
+
+      {
+        title: "Seksi Bidang Kerohanian",
+        members: [
+          ["Fely Hoiriyah", "Ketua Seksi", "XI ATPH 2"],
+          ["Rena Oktaviani Lestari", "Anggota", "X ATPH 2"],
+          ["Iqhfal Rashid Hanif", "Anggota", "X DKV 2"],
+          ["Kanza Aulia Putri", "Anggota", "X ATPH 2"],
+          ["Zahra Dwi Ramadhani", "Anggota", "X ATPH 1"],
+          ["Vivi Rosalita", "Anggota", "DKV 1 "],
+          ["Laila Ramadani", "Anggota", "X RPL 1"],
+          ["Fadila Aulia", "Anggota", "X RPL 1"],
+          ["Aldo Wahyu Pranata", "Anggota", "X ATPH 2"]
+        ]
+      },
+
+      {
+        title: "Seksi Bidang Kedisiplinan",
+        members: [
+          ["Novran Irpandi", "Ketua Seksi", "XI TKR"],
+          ["Damar Sasongko. M", "Anggota", "XI ATPH 1"],
+          ["Ahmad Farid Akbar", "Anggota", "X TKR 2"],
+          ["Kevin Arya Perdana", "Anggota", "X TKR 1"],
+          ["Riski Pratama", "Anggota", "X RPL 2"],
+          ["Arif Akhy Assidik", "Anggota", "X ATPH 2"],
+          ["Fais", "Anggota", "X TKR 2"],
+          ["Ridwan", "Anggota", "X ATPH 2"],
+          ["Mamay Mailani", "Anggota", "X DKV 1"],
+          ["Fenilita", "Anggota", "X RPL 1"],
+          ["Putri Nurhidayah", "Anggota", "X RPL 2"]
+        ]
+      },
+
+      {
+        title: "Seksi Bidang Keamanan",
+        members: [
+          ["Muhamad Rosyid", "Ketua Seksi", "X DKV 1"],
+          ["Reno Azril Al Bukhori", "Anggota", "XI RPL"],
+          ["Efan Saputra", "Anggota", "X RPL 2"],
+          ["Rifki Ramadan", "Anggota", "X TKR 1"],
+          ["Alves Fabian Sky", "Anggota", "X TKR 1"],
+          ["Miko Arnando", "Anggota", "X TKR 1"],
+          ["Cahya Khairunisa", "Anggota", "X RPL 2"],
+          ["Dewi Nadiatul Haq", "Anggota", "X RPL 2"],
+          ["Atika Ayu Pratiwi", "Anggota", "DKV 1 "],
+          ["Aurelia Vivia Avianti", "Anggota", "DKV 1 "]
+        ]
+      },
+
+      {
+        title: "Seksi Bidang Kreativitas, Keterampilan dan Kewirausahaan",
+        members: [
+          ["Ana Riana Risti", "Ketua Seksi", "XI ATPH 1"],
+          ["Riska Aulia", "Anggota", "XI ATPH 1"],
+          ["Nadia Nur Alfiani", "Anggota", "X RPL 2"],
+          ["Mila Artika Sari", "Anggota", "X RPL 2"],
+          ["Safina Azzalia", "Anggota", "X RPL 1"],
+          ["Mirsyha Raiel Amanda", "Anggota", "X DKV 2"],
+          ["Anggun Ratna Mulyani", "Anggota", "X DKV 1"],
+          ["Riani Mr", "Anggota", "X DKV 1"],
+          ["Seli Anggraini", "Anggota", "X DKV 1"]
+        ]
+      },
+
+      {
+        title: "Seksi Bidang Kualitas Jasmani, Kesehatan dan Gizi",
+        members: [
+          ["Anisatul Maghfiroh", "Ketua Seksi", "XI ATPH 2"],
+          ["Nurlita", "Anggota", "XI ATPH 2"],
+          ["Alfa Mawaddah Ramadhani", "Anggota", "X DKV 2"],
+          ["Marsya", "Anggota", "X RPL 2"],
+          ["Delvia Ima Suryani", "Anggota", "X RPL 1"],
+          ["Winda Lestari", "Anggota", "X DKV 1"],
+          ["Talita Tri Salsabila", "Anggota", "X ATPH 2"],
+          ["Nadia Salsabila", "Anggota", "X DKV 2"],
+          ["Jeni Yuli Ani", "Anggota", "X RPL 1"],
+          ["Lilis Widia Sari", "Anggota", "X RPL 1"]
+        ]
+      },
+
+      {
+        title: "Seksi Bidang Teknologi, Informasi dan Komunikasi (TIK)",
+        members: [
+          ["Rachel Nadia Sabela", "Ketua Seksi", "XI ATPH 1"],
+          ["Santi Ajeng Nastitiwati", "Anggota", "XI ATPH 1"],
+          ["Bima Maulana", "Anggota", "XI ATPH 1"],
+          ["Nandana Azmi Rafi", "Anggota", "X RPL 2"],
+          ["Ahmad Abrori Sodiq", "Anggota", "X ATPH 1"],
+          ["Marsel Deri Laksana", "Anggota", "X RPL 2"],
+          ["Aqila Ramadani", "Anggota", "X RPL 1"],
+          ["Rahmad Iqbal Al Fadilah", "Anggota", "X ATPH 2"],
+          ["Riska Dwi Yanti", "Anggota", "X ATPH 1"],
+          ["Aulia Oktamara Rasuma", "Anggota", "X RPL 2"],
+          ["M. Aldi Saputra", "Anggota", "X RPL 2"]
+        ]
+      }
+    ];
+
+    function escapeOrgHTML(value) {
+      return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      })[char]);
+    }
+
+    function getOrgInitials(name) {
+      return name
+        .trim()
+        .split(/\s+/)
+        .slice(0, 2)
+        .map(word => word.charAt(0).toUpperCase())
+        .join("");
+    }
+
+    const orgDirectory = document.getElementById("orgDirectory");
+
+    window.renderOsisMembersDirectory = function renderOsisMembersDirectory(sections) {
+      if (!orgDirectory || !Array.isArray(sections) || sections.length === 0) return;
+
+      const allMembers = sections.flatMap((section, sectionIndex) =>
+        section.members.map((member, memberIndex) => {
+          const isArray = Array.isArray(member);
+          return {
+            name: isArray ? member[0] : member.name,
+            role: isArray ? member[1] : member.role,
+            className: isArray ? member[2] : member.className,
+            photoUrl: isArray ? "" : (member.photoUrl || ""),
+            section: section.title,
+            sectionIndex,
+            memberIndex
+          };
+        })
+      );
+
+      let activeMember = 0;
+      let activeFilter = "Semua";
+
+      const photoPath = member => {
+        if (member.photoUrl) return member.photoUrl;
+        const folders = [
+          "pengurus inti",
+          "humas",
+          "kerohanian",
+          "kedisiplinan",
+          "keamanan",
+          "kreatifitas",
+          "jasmani",
+          "teknologi informasi"
+        ];
+        const folder = folders[member.sectionIndex] || "pengurus inti";
+        return `images/anggota/${folder}/${member.name.toLowerCase()}.jpg`;
+      };
+
+      orgDirectory.innerHTML = `
+        <div class="org-filter" id="orgFilter">
+          <button class="org-filter-btn active" data-filter="Semua">Semua</button>
+          ${sections.map(section => `
+            <button class="org-filter-btn" data-filter="${escapeOrgHTML(section.title)}">
+              ${escapeOrgHTML(section.title)}
+            </button>
+          `).join("")}
+        </div>
+
+        <div class="org-showcase">
+          <div class="org-showcase-copy">
+            <span class="org-showcase-kicker">PENGURUS OSIS 2026/2027</span>
+            <span class="org-showcase-count" id="orgShowcaseCount">01 / ${String(allMembers.length).padStart(2, "0")}</span>
+            <div class="org-showcase-photo-wrap">
+              <div class="org-showcase-photo" id="orgShowcasePhoto">
+                <span class="org-photo-fallback" id="orgPhotoFallback">SA</span>
+              </div>
+            </div>
+            <div class="org-showcase-text">
+              <p id="orgShowcaseSection">PENGURUS INTI</p>
+              <h3 id="orgShowcaseName">Nama Anggota</h3>
+              <div class="org-showcase-meta">
+                <span id="orgShowcaseRole">Jabatan</span>
+                <span id="orgShowcaseClass">Kelas</span>
+              </div>
+            </div>
+          </div>
+          <div class="org-showcase-controls">
+            <button type="button" id="orgPrev" aria-label="Anggota sebelumnya">←</button>
+            <div class="org-showcase-progress"><span id="orgProgress"></span></div>
+            <button type="button" id="orgNext" aria-label="Anggota berikutnya">→</button>
+          </div>
+        </div>
+
+        <div class="org-thumb-heading">
+          <span>PILIH ANGGOTA</span>
+          <span id="orgThumbCount">${allMembers.length} anggota</span>
+        </div>
+        <div class="org-thumb-track" id="orgThumbTrack"></div>
+      `;
+
+      const visibleMembers = () => activeFilter === "Semua"
+        ? allMembers
+        : allMembers.filter(member => member.section === activeFilter);
+
+      function renderMember(index) {
+        const members = visibleMembers();
+        if (!members.length) return;
+        activeMember = (index + members.length) % members.length;
+        const member = members[activeMember];
+        const photo = photoPath(member);
+        const initials = getOrgInitials(member.name);
+        const photoBox = document.getElementById("orgShowcasePhoto");
+        const showcaseCopy = document.querySelector(".org-showcase-copy");
+
+        showcaseCopy.classList.remove("is-changing");
+        void showcaseCopy.offsetWidth;
+        showcaseCopy.classList.add("is-changing");
+
+        photoBox.innerHTML = `
+          <span class="org-photo-fallback">${escapeOrgHTML(initials)}</span>
+          <img src="${escapeOrgHTML(photo)}" alt="Foto ${escapeOrgHTML(member.name)}">
+        `;
+        const img = photoBox.querySelector("img");
+        img.addEventListener("error", () => {
+          img.remove();
+        }, { once: true });
+
+        document.getElementById("orgShowcaseCount").textContent =
+          `${String(activeMember + 1).padStart(2, "0")} / ${String(members.length).padStart(2, "0")}`;
+        document.getElementById("orgShowcaseSection").textContent = member.section.toUpperCase();
+        document.getElementById("orgShowcaseName").textContent = member.name;
+        document.getElementById("orgShowcaseRole").textContent = member.role;
+        document.getElementById("orgShowcaseClass").textContent = `Kelas ${member.className}`;
+        document.getElementById("orgProgress").style.width =
+          `${((activeMember + 1) / members.length) * 100}%`;
+        document.getElementById("orgThumbCount").textContent = `${members.length} anggota`;
+
+        document.getElementById("orgThumbTrack").innerHTML = members.map((item, i) => `
+          <button type="button" class="org-thumb ${i === activeMember ? "active" : ""}" data-index="${i}">
+            <span class="org-thumb-photo">
+              <span>${escapeOrgHTML(getOrgInitials(item.name))}</span>
+              <img src="${escapeOrgHTML(photoPath(item))}" alt="" loading="lazy">
+            </span>
+            <span class="org-thumb-name">${escapeOrgHTML(item.name)}</span>
+            <span class="org-thumb-role">${escapeOrgHTML(item.role)}</span>
+          </button>
+        `).join("");
+
+        document.querySelectorAll(".org-thumb-photo img").forEach(thumbImg => {
+          thumbImg.addEventListener("error", () => thumbImg.remove(), { once: true });
+        });
+      }
+
+      document.getElementById("orgFilter").addEventListener("click", event => {
+        const button = event.target.closest("[data-filter]");
+        if (!button) return;
+        activeFilter = button.dataset.filter;
+        document.querySelectorAll(".org-filter-btn").forEach(btn =>
+          btn.classList.toggle("active", btn === button)
+        );
+        renderMember(0);
+      });
+
+      document.getElementById("orgThumbTrack").addEventListener("click", event => {
+        const button = event.target.closest("[data-index]");
+        if (button) renderMember(Number(button.dataset.index));
+      });
+
+      document.getElementById("orgPrev").addEventListener("click", () => renderMember(activeMember - 1));
+      document.getElementById("orgNext").addEventListener("click", () => renderMember(activeMember + 1));
+
+      document.getElementById("orgTotal").textContent = allMembers.length;
+      renderMember(0);
+    };
+
+    window.renderOsisMembersDirectory(orgSections);
+
+
+  </script>
+
+</section>
+
+
+    <!-- PROGRAM KERJA -->
+    <section class="program-section section-pad" id="program">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <div>
+            <p class="overline">03 / RENCANA AKSI</p>
+            <h2>Program <em>kerja.</em></h2>
+          </div>
+          <p>Ruang untuk ide, kegiatan, dan kontribusi nyata bagi sekolah.</p>
+        </div>
+
+<div class="filter-row reveal" role="group" aria-label="Filter program kerja">
+  <button class="filter-btn active" data-filter="all">Semua</button>
+  <button class="filter-btn" data-filter="aspirasi">Aspirasi</button>
+  <button class="filter-btn" data-filter="kreativitas">Kreativitas</button>
+  <button class="filter-btn" data-filter="kewirausahaan">Kewirausahaan</button>
+</div>
+
+<div class="program-grid" id="programGrid">
+
+  <article class="program-card reveal" data-category="aspirasi">
+    <div class="program-top"><span>PROGRAM 01</span><span class="program-symbol">↗</span></div>
+    <div class="program-icon">◎</div>
+    <h3>SPEAK</h3>
+    <p><strong><em>School Place for Expression, Aspiration, and Kritik</em></strong><br>
+    Menyediakan wadah aspirasi digital bagi siswa untuk menyampaikan ide, saran, dan kritik sebagai bahan evaluasi dan perbaikan bersama OSIS.</p>
+    <span class="category-tag">ASPIRASI</span>
+  </article>
+
+  <article class="program-card reveal reveal-delay-1" data-category="kreativitas">
+    <div class="program-top"><span>PROGRAM 02</span><span class="program-symbol">↗</span></div>
+    <div class="program-icon">✳</div>
+    <h3>SHOWCASE</h3>
+    <p><strong><em>Show Your Creativity and Skills</em></strong><br>
+    Mengadakan pameran karya siswa SMK Negeri 1 Katibung (meliputi RPL, DKV, ATPH, serta TKR) untuk mewadahi kreativitas, menunjukkan potensi, dan menginspirasi inovasi.</p>
+    <span class="category-tag">KREATIVITAS</span>
+  </article>
+
+  <article class="program-card reveal reveal-delay-2" data-category="kewirausahaan">
+    <div class="program-top"><span>PROGRAM 03</span><span class="program-symbol">↗</span></div>
+    <div class="program-icon">◇</div>
+    <h3>SCHOOLPRENEUR FEST</h3>
+    <p><strong><em>Create, Sell, Inspire!</em></strong><br>
+    Mengadakan bazar penjualan makanan, minuman, dan produk kreatif siswa saat peringatan hari-hari istimewa untuk melatih jiwa kewirausahaan, kreativitas, dan disiplin.</p>
+    <span class="category-tag">KEWIRAUSAHAAN</span>
+  </article>
+
+    </div>
+    </section>
+
+    <!-- GALERI -->
+    <section class="gallery-section section-pad section-dark" id="kegiatan">
+      <div class="container">
+
+        <div class="section-heading light-heading reveal">
+          <div>
+            <p class="overline gold-text">04 / CERITA DALAM GAMBAR</p>
+            <h2>Ruang <em>kegiatan.</em></h2>
+          </div>
+          <p>Momen kebersamaan dan aktivitas yang membentuk cerita organisasi.</p>
+        </div>
+
+        <!-- Galeri diisi dari Supabase -->
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+        <p class="gallery-note">
+          Dokumentasi resmi kegiatan OSIS akan ditampilkan di sini.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ASPIRASI SPEAK / KONTAK -->
+    <section class="section-pad section-dark" id="aspirasi">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="overline gold-text">05 / PROGRAM SPEAK</p>
+          <h2>Sampaikan <em>aspirasimu.</em></h2>
+          <p>
+            Ruang digital bagi siswa SMKN 1 Katibung untuk mengirimkan ide kegiatan, saran, maupun kritik membangun langsung ke database OSIS.
+          </p>
+          <div class="contact-detail">
+            <span>LOKASI SEKOLAH</span>
+            <strong>SMK Negeri 1 Katibung, Lampung Selatan</strong>
+          </div>
+          <div class="contact-detail">
+            <span>KELOLA DATABASE</span>
+            <strong><a href="admin.html" style="color:#d6b36a;text-decoration:underline;">Buka Portal Admin OSIS ↗</a></strong>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-heading">
+            <span>KOTAK ASPIRASI SPEAK</span>
+            <small>Tersimpan ke database</small>
+          </div>
+          <label>
+            Nama Lengkap (atau Anonim)
+            <input type="text" name="name" required placeholder="Contoh: Budi Santoso / Anonim">
+          </label>
+          <label>
+            Kelas / Jurusan (opsional)
+            <input type="text" name="class_name" placeholder="Contoh: XI RPL">
+          </label>
+          <label>
+            Kategori
+            <input type="text" name="category" value="Aspirasi" placeholder="Aspirasi / Saran / Kritik">
+          </label>
+          <label>
+            Pesan / Aspirasi
+            <textarea name="message" rows="4" required placeholder="Tulis ide, saran, atau masukan untuk kemajuan sekolah..."></textarea>
+          </label>
+          <button type="submit" class="button button-gold submit-button">Kirim Aspirasi <span>↗</span></button>
+          <p class="form-feedback" id="formFeedback">Pesan akan tersimpan langsung ke database Supabase OSIS.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+
+      <a class="brand footer-brand" href="#beranda">
+        <div class="brand-logos">
+          <img class="brand-logo-img" src="images/logo-sekolah.jpg" alt="Logo SMKN 1 Katibung">
+          <img class="brand-logo-img" src="images/logo-osis.jpg" alt="Logo OSIS">
+        </div>
+        <div class="brand-copy">
+          <strong>OSIS SMKN 1 KATIBUNG</strong>
+          <small>Periode 2026/2027</small>
+        </div>
+      </a>
+
+      <p>Membangun ruang tumbuh, kolaborasi, dan kontribusi positif.</p>
+
+      <a href="#top" class="back-top">KEMBALI KE ATAS ↑</a>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear">2026</span> OSIS SMKN 1 Katibung.</span>
+      <span><a href="admin.html" style="color:#d6b36a;">Portal Admin</a> · Dibuat untuk ruang kolaborasi siswa.</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Pratinjau foto">
+
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup pratinjau">×</button>
+
+    <button class="lightbox-backdrop" id="lightboxBackdrop" aria-label="Tutup pratinjau"></button>
+
+    <figure>
+      <img id="lightboxImage" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+  <script src="supabase-config.js"></script>
+  <script src="supabase-public.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
